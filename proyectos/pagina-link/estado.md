@@ -12,17 +12,18 @@ estado: ABIERTO
 aspetto del portfolio Otro Rumbo, per chi arriva da Instagram sul telefono.
 Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 
-- En vivo / dónde se ve: aún nada
+- En vivo / dónde se ve: https://otrorumbo-links.vercel.app (Vercel, deploy
+  automatico da `main`)
 - Código: repo privato `rutolorachele-debug/otrorumbo-links`, ramo `main`
   (HTML e CSS statici, nessuna build); il portfolio
   `rutolorachele-debug/otro-rumbo` si legge e non si modifica
 
 ## Dónde retomar (2026-12-11)
 
-Design approvato da Rachele (versione 7, vedi decisioni). La pagina è nel
-repo `otrorumbo-links` su `main` (2026-12-11), riprovata da lì a 390 × 844,
-360 × 640 e 1440 × 900. Siguiente: Rachele collega il repo a Vercel (Lola
-spiega i passi).
+Pagina online su https://otrorumbo-links.vercel.app (2026-12-11): Vercel
+segnala il deploy di `main` completato. Lola non può aprirla da qui (la rete
+della sessione non permette vercel.app). Siguiente: Rachele la apre dal
+telefono, anche dentro Instagram, e dice cosa vede.
 
 ## Decisiones de este frente
 
@@ -90,6 +91,6 @@ spiega i passi).
 
 ## Cola
 
-1. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
+1. Rachele controlla la pagina dal telefono (browser e dentro Instagram)
 2. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
 3. Link nella bio di Instagram (Rachele)
