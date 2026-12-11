@@ -44,6 +44,17 @@ Aperto e non deciso: il tocco che salta l'apertura.
    ferma, i messaggi spariscono dietro di lei come col tocco. Rimbalzo
    strano all'apertura: col tocco non c'è, probabilmente dal
    trascinamento (al rilascio riparte con `inOut`). Da verificare.
+   **Durata: resta 1000 ms per ora** (Rachele 2026-12-11; 800 ms non è un
+   token: brief §5 ha 600/1000/3000; si riguarda dopo il resto).
+   **Corretto sul ramo di prova `prova-card-mobile` (Portfolio b526efd,
+   anteprima Vercel, NON online):** messaggi e tag nascosti solo a card
+   arrivata chiusa (stato `chatCardShut`): scendono e spariscono sotto il
+   bordo dei tag; col dito la card cambia altezza invece di spostarsi
+   (barra sempre ferma, misurata a 532 px in tutti i casi); al rilascio la
+   durata è in proporzione al tragitto restante (velocità costante, curva
+   del brief); niente selezione di testo trascinando col mouse (annullava
+   il gesto dopo). Provato da Lola in Chrome a misura iPhone 13. Da
+   vedere da Rachele su iPhone: lentezza, rimbalzo all'apertura.
 9. **Pulsante del prototipo:** in alto a destra nel progetto, non
    flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
