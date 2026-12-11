@@ -53,8 +53,12 @@ Aperto e non deciso: il tocco che salta l'apertura.
    (barra sempre ferma, misurata a 532 px in tutti i casi); al rilascio la
    durata è in proporzione al tragitto restante (velocità costante, curva
    del brief); niente selezione di testo trascinando col mouse (annullava
-   il gesto dopo). Provato da Lola in Chrome a misura iPhone 13. Da
-   vedere da Rachele su iPhone: lentezza, rimbalzo all'apertura.
+   il gesto dopo). Provato da Lola in Chrome a misura iPhone 13. Rachele
+   su iPhone: «problema risolto». Poi trovato: a card chiusa la
+   sfumatura in alto (`.chat-fade`, 80 px) restava accesa e copriva la
+   barra; ora spenta mentre si chiude, da chiusa e trascinando
+   (`data-closing`, `.is-dragging`), commit d4f372d sullo stesso ramo,
+   misurato da Lola. Da vedere da Rachele: sfumatura, lentezza, rimbalzo.
 9. **Pulsante del prototipo:** in alto a destra nel progetto, non
    flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
