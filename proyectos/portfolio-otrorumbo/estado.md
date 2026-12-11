@@ -22,7 +22,7 @@ visiva.
 
 ## Dove riprendere (2026-11-17)
 
-**Mobile: online (Portfolio commit d4f372d, 2026-12-11).**
+**Mobile: online (Portfolio commit 142be77, 2026-12-11).**
 Fatto: apertura come il desktop (approvata su iPhone); card aperta 570
 su 844, sempre; tag uno per riga, larghi quanto il testo; card chiusa =
 barra e maniglia, che con tocco o trascinamento apre e chiude; barra del
@@ -38,14 +38,18 @@ Chiudendo, messaggi e tag scendono e spariscono sotto il bordo dei tag e
 si nascondono solo a card chiusa (`chatCardShut`). La sfumatura in alto è
 spenta mentre la card si chiude, da chiusa e trascinando. Trascinando col
 mouse il testo non si seleziona.
+**Pulsante del prototipo (punto 9, approvato su iPhone):** su mobile
+«Abrir prototipo» sta sotto la descrizione del progetto (sotto le
+etichette se non c'è descrizione), a sinistra, largo quanto il testo, e
+scorre con l'articolo. Niente pulsante flottante. Accanto al titolo no:
+non regge con titoli lunghi (Rachele). Desktop invariato.
 Non verificato: tocco su un tag a card aperta, conversazione lunga.
 Aperto e non deciso: il tocco che salta l'apertura.
-Ramo `prova-card-mobile` ancora su GitHub: questa sessione non può
-cancellarlo (403); lo cancella Rachele da GitHub (Branches) o resta.
+Rami `prova-card-mobile` e `prova-prototipo-mobile` ancora su GitHub:
+questa sessione non può cancellarli (403); li cancella Rachele da GitHub
+(Branches) o restano.
 
 **Mobile, da fare (Rachele, 2026-11-26), in ordine:**
-9. **Pulsante del prototipo:** in alto a destra nel progetto, non
-   flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
     se succede anche su desktop e correggere anche lì.
 11. **Scrollbar:** toglierla dai progetti su mobile.
@@ -60,7 +64,7 @@ cancellarlo (403); lo cancella Rachele da GitHub (Branches) o resta.
     l'ultimo messaggio e i tag la card si alza insieme ai messaggi.
     Nota per quando si fa: oggi la card aperta è 570 su 844, sempre
     (decisione del 2026-11-25); questo punto la cambia durante l'apertura.
-**Siguiente:** Lola e Rachele partono dal 9, uno per volta.
+**Siguiente:** Lola e Rachele partono dal 10, uno per volta.
 
 **Favicon (online, Portfolio commit adbb0d3):** il sole di Rachele
 ritagliato quadrato, tratto più spesso, accento #AA316E:
