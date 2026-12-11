@@ -57,6 +57,19 @@ Aperto e non deciso: il tocco che salta l'apertura.
     (decisione del 2026-11-25); questo punto la cambia durante l'apertura.
 **Siguiente:** Lola e Rachele partono dall'8, uno per volta.
 
+**Favicon (2026-12-11, Portfolio commit adbb0d3, pubblicato con l'ok di
+Rachele, senza anteprima per sua scelta):** al posto della «N» di Next.js
+(`app/favicon.ico` del modello) e del sole da 2732×2048 / 1,4 MB
+(`public/favicon.png`, tolto) ora il sole di Rachele ritagliato quadrato,
+tratto più spesso, accento #AA316E: `app/favicon.ico` (16+32),
+`app/icon.png` (32), `app/apple-icon.png` (180, su --caldo #FEF8F5, per
+l'iPhone). Next li dichiara da solo: tolto `icons` da `layout.tsx`.
+Verificato in locale (3 icone dichiarate, tutte 200). Originale del sole:
+nella storia di git (prima di adbb0d3) e, secondo il CLAUDE.md del
+Portfolio, in `../Portfolio assets/` sul pc (non controllato). `metadataBase` dice
+`otro-rumbo.vercel.app`: Rachele dice che funzionano entrambi i domini,
+resta così.
+
 **Fatto (2026-11-23, sidebar):** ritocchi in commit 1344469 del Portfolio,
 pubblicati (push 9d21e72..1344469, online verificato): "Proyectos" fisso (scorre solo la
 lista, `.sidebar-list`), 12 tra le card, chip a 4, card `--vetro-campo`
