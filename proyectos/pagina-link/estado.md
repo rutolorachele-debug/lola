@@ -18,13 +18,11 @@ Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 
 ## Dónde retomar (2026-12-11)
 
-Versione 2 costruita in locale (`/home/user/pagina-link`, HTML e CSS
-statici, fuori da questo repo) con le correzioni di Rachele, provata a
-390 × 844, 360 × 640 e 1440 × 900. Email = «Email me» (approvato, tutti
-i bottoni alti 48). CTA «Talk to my portfolio» approvata. Versione 4 in
-prova: grande, due, uno, due (vedi decisioni). Siguiente: Rachele guarda la
-versione 7 (vetro più trasparente), poi crea il repo
-privato.
+Design approvato da Rachele (versione 7, vedi decisioni). La pagina è in
+locale in `/home/user/pagina-link` (HTML e CSS statici, fuori da questo
+repo; il contenitore della sessione è temporaneo, quindi va caricata nel repo
+nuovo appena esiste). Provata a 390 × 844, 360 × 640 e 1440 × 900.
+Siguiente: Rachele crea il repo privato `otrorumbo-links`.
 
 ## Decisiones de este frente
 
@@ -68,9 +66,11 @@ privato.
   uguali tra loro. Tornano uno per riga a larghezza piena con «See more on
   Behance», «Follow me on LinkedIn», «Follow me on Instagram»; calendario
   ed email restano affiancati a 72px.
-- **2026-12-11 · vetro più trasparente (in prova)** — bottoni (non la CTA)
-  con `--vetro-sidebar` del portfolio (bianco 34%) invece di `--vetro-card`
-  (rosato 50%). Da confermare da Rachele.
+- **2026-12-11 · vetro più trasparente** — bottoni (non la CTA) con
+  `--vetro-sidebar` del portfolio (bianco 34%) invece di `--vetro-card`
+  (rosato 50%). Rachele: «molto più bello da vedere». Il valore è del
+  portfolio, cambia solo il ruolo (lì è il vetro della sidebar). Design
+  della pagina approvato («ci siamo»).
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -90,9 +90,8 @@ privato.
 
 ## Cola
 
-1. Rachele guarda la versione 7 e decide quale vetro tenere
-2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
-3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
-4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
-5. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
-6. Link nella bio di Instagram (Rachele)
+1. Rachele crea il repo privato su GitHub (Lola spiega i passi)
+2. Lola collega il repo, carica la pagina e la riprova
+3. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
+4. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
+5. Link nella bio di Instagram (Rachele)
