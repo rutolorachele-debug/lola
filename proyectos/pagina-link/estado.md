@@ -18,9 +18,9 @@ Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 
 ## Dónde retomar (2026-12-11)
 
-Letto il repo del portfolio (commit c5d3f80) e fatto l'elenco dei file da
-prendere. Manca il file del logo «Otro Rumbo» (marchio con sole): nel repo
-c'è solo dentro `copertina.png`. Siguiente: Rachele sceglie il logo.
+Prima versione costruita in locale (HTML e CSS statici, fuori da questo
+repo) e provata a 390 × 844 e 1440 × 900. Siguiente: Rachele guarda gli
+screenshot, poi crea il repo privato (Lola spiega i passi).
 
 ## Decisiones de este frente
 
@@ -37,6 +37,13 @@ c'è solo dentro `copertina.png`. Siguiente: Rachele sceglie il logo.
 - **2026-12-11 · fuori pagina** — favicon: sole statico (un fotogramma del
   logo animato); titolo e anteprima come nel portfolio; link nella stessa
   scheda su mobile.
+
+- **2026-12-11 · risposte di Rachele** — logo: la scritta «otrorumbo» del
+  sito, stesse misure (24px mobile e desktop); la copertina e il marchio con
+  sole sono vecchi, la copertina nuova arriva dopo. Icone: le stesse del
+  portfolio (prenota = mail-love-01, email = at). Bottoni: come i bottoni in
+  vetro (vetro-card, raggio 12) più l'icona. Font: quelli del sito, i
+  documenti sono indietro. Link nella stessa scheda anche su desktop.
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -56,9 +63,9 @@ c'è solo dentro `copertina.png`. Siguiente: Rachele sceglie il logo.
 
 ## Cola
 
-1. Decidere il logo (Rachele): file del marchio «Otro Rumbo» con sole, o la
-   scritta «otrorumbo» del sito
+1. Rachele guarda gli screenshot della prima versione
 2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
 3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
 4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
-5. Link nella bio di Instagram (Rachele)
+5. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
+6. Link nella bio di Instagram (Rachele)
