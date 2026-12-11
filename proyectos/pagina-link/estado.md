@@ -23,7 +23,7 @@ statici, fuori da questo repo) con le correzioni di Rachele, provata a
 390 × 844, 360 × 640 e 1440 × 900. Email = «Email me» (approvato, tutti
 i bottoni alti 48). CTA «Talk to my portfolio» approvata. Versione 4 in
 prova: grande, due, uno, due (vedi decisioni). Siguiente: Rachele guarda la
-versione 4, poi crea il repo privato.
+versione 5 (calendario ed email a 72px), poi crea il repo privato.
 
 ## Decisiones de este frente
 
@@ -60,6 +60,9 @@ versione 4, poi crea il repo privato.
   larghezza piena («See more on Behance», è l'unico link sul lavoro),
   LinkedIn e Instagram affiancati con il solo nome («Follow me on…» non sta
   in mezzo bottone). · Intención: ritmo alternato invece di una lista.
+- **2026-12-11 · calendario ed email più alti** — restano affiancati ma
+  «un po' più di spazio verticale» (Rachele): 72px (padding 24, token del
+  portfolio). Criterio di Lola: tre livelli, CTA 108 > lavoro 72 > social 48.
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -79,7 +82,7 @@ versione 4, poi crea il repo privato.
 
 ## Cola
 
-1. Rachele guarda la versione 4 (composizione grande, due, uno, due)
+1. Rachele guarda la versione 5 (calendario ed email a 72px)
 2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
 3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
 4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
