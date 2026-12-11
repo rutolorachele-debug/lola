@@ -34,8 +34,16 @@ Non verificato: tocco su un tag a card aperta, conversazione lunga.
 Aperto e non deciso: il tocco che salta l'apertura.
 
 **Mobile, da fare (Rachele, 2026-11-26), in ordine:**
-8. **Chiusura della card:** quello che sta sotto sparisce e lascia uno
-   spazio vuoto da cui si vede il tramonto; i messaggi spariscono di colpo.
+8. **Movimento della card (unisce 8 e 14; riscritto da Rachele
+   2026-12-11):** col tocco sulla maniglia (apre e chiude) la barra resta
+   ferma, ok; restano: card molto lenta (1 s, `MOTION.dur.layout`,
+   `power2.inOut`) e, chiudendo, messaggi che spariscono di colpo (il
+   codice li nasconde all'inizio con `data-shut`, la card si chiude vuota).
+   Col trascinamento la barra scende col dito, sparisce e riappare (la
+   card si sposta con `y`, poi torna su accorciandosi): deve restare
+   ferma, i messaggi spariscono dietro di lei come col tocco. Rimbalzo
+   strano all'apertura: col tocco non c'è, probabilmente dal
+   trascinamento (al rilascio riparte con `inOut`). Da verificare.
 9. **Pulsante del prototipo:** in alto a destra nel progetto, non
    flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
@@ -44,9 +52,7 @@ Aperto e non deciso: il tocco che salta l'apertura.
 12. **Logo:** molto piccolo; probabilmente anche su desktop.
 13. **Tag alla riapertura:** aprendo la card con i tag ancora attivi,
     devono comparire insieme ai messaggi, senza rompere il componente.
-14. **Trascinare in giù:** oggi scorre tutto, barra di testo inclusa, e
-    poi riappare. La barra non si muove mai; i messaggi spariscono dietro
-    di lei, come quando si chiude toccando la maniglia.
+14. **Trascinare in giù:** unito all'8 (2026-12-11).
 15. **Apertura, altezza della card:** oggi la card entra più alta dei
     messaggi e lascia uno spazio vuoto sopra; poi, con l'ultimo messaggio
     e i tag, i messaggi scorrono in su e spariscono per far posto a tag e
