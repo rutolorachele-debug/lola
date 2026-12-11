@@ -21,8 +21,8 @@ Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 ## Dónde retomar (2026-12-11)
 
 Pagina online su https://otrorumbo-links.vercel.app (2026-12-11) e
-controllata da Rachele dal telefono. Siguiente: copertina nuova per
-l'anteprima, poi link nella bio di Instagram.
+controllata da Rachele dal telefono. Copertina nell'anteprima (2026-12-11).
+Siguiente: link nella bio di Instagram.
 
 ## Decisiones de este frente
 
@@ -90,10 +90,12 @@ l'anteprima, poi link nella bio di Instagram.
 
 ## Cola
 
-1. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
-2. Link nella bio di Instagram (Rachele)
+1. Link nella bio di Instagram (Rachele)
 
 ## Punti fatti
 
 - Rachele controlla la pagina dal telefono (browser e dentro Instagram).
   Fatto: 2026-12-11, «tutto fatto».
+- Copertina nuova (Rachele, nel portfolio: `public/copertina.png`, 1200x630)
+  aggiunta all'anteprima della pagina link (`img/copertina.png`,
+  commit 271e51c). Fatto: 2026-12-11.
