@@ -18,9 +18,11 @@ Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 
 ## Dónde retomar (2026-12-11)
 
-Prima versione costruita in locale (HTML e CSS statici, fuori da questo
-repo) e provata a 390 × 844 e 1440 × 900. Siguiente: Rachele guarda gli
-screenshot, poi crea il repo privato (Lola spiega i passi).
+Versione 2 costruita in locale (`/home/user/pagina-link`, HTML e CSS
+statici, fuori da questo repo) con le correzioni di Rachele, provata a
+390 × 844, 360 × 640 e 1440 × 900. Aperto: «Send me an email» va a capo
+nel mezzo bottone (riga alta 60px invece di 48); Lola propone «Email me».
+Siguiente: Rachele approva nome CTA ed etichetta email, poi crea il repo privato.
 
 ## Decisiones de este frente
 
@@ -44,6 +46,13 @@ screenshot, poi crea il repo privato (Lola spiega i passi).
   portfolio (prenota = mail-love-01, email = at). Bottoni: come i bottoni in
   vetro (vetro-card, raggio 12) più l'icona. Font: quelli del sito, i
   documenti sono indietro. Link nella stessa scheda anche su desktop.
+- **2026-12-11 · correzioni di Rachele** — logo 30px, riga sotto più
+  piccola (12px). Portfolio come CTA «come i tag» (colori chip accento) e
+  alto circa due bottoni (108px); nome proposto da Lola «Chat with my AI
+  portfolio» + «Ask it anything about my work», da confermare. Sotto,
+  Book a call ed email affiancati a metà larghezza; poi «See more on
+  Behance», «Follow me on LinkedIn», «Follow me on Instagram». Criterio di
+  Lola: CTA con raggio 12 (non pillola) per coerenza con la pila.
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -63,7 +72,7 @@ screenshot, poi crea il repo privato (Lola spiega i passi).
 
 ## Cola
 
-1. Rachele guarda gli screenshot della prima versione
+1. Rachele conferma nome della CTA ed etichetta email (versione 2)
 2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
 3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
 4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
