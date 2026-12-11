@@ -58,7 +58,9 @@ Aperto e non deciso: il tocco che salta l'apertura.
    sfumatura in alto (`.chat-fade`, 80 px) restava accesa e copriva la
    barra; ora spenta mentre si chiude, da chiusa e trascinando
    (`data-closing`, `.is-dragging`), commit d4f372d sullo stesso ramo,
-   misurato da Lola. Da vedere da Rachele: sfumatura, lentezza, rimbalzo.
+   misurato da Lola. **Approvato da Rachele su iPhone (2026-12-11, «tutto
+   perfetto»):** sfumatura ok, 1000 ms vanno bene, niente rimbalzo
+   segnalato. Da pubblicare (merge su master) con il suo ok.
 9. **Pulsante del prototipo:** in alto a destra nel progetto, non
    flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
