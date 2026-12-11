@@ -25,6 +25,7 @@ Una ficha = un hecho; el diario de un frente, en `historial/`. Este índice se c
 - [PowerShell tra virgolette singole](powershell-virgolette-singole.md) — da Bash `powershell -Command '...'`, mai doppie: Bash mangia i `$`
 - [Temp: escludere claude](temp-escludere-claude.md) — pulendo `AppData\Local\Temp` lasciare la cartella `claude` (output dei comandi di Lola)
 - [Lola su GitHub](lola-su-github.md) — copia privata in rutolorachele-debug/lola; ogni commit fa push da solo (hook in `.git/hooks`, da ricreare su un pc nuovo)
+- [Limiti della sessione cloud](limiti-sessione-cloud.md) — da qui niente sito Vercel, link diretti delle anteprime, cancellare rami, variabili locali Figma; Rachele indagherà il perché
 - [Idea di Rachele prima](idea-di-rachele-prima.md) — un'idea sua si ripete con le sue parole e si aspetta il sì PRIMA di toccare, anche se ha già detto "fallo"; varianti mie solo dopo
 - [Portfolio da iPhone in locale](portfolio-da-iphone-in-locale.md) — allowedDevOrigins + niente API solo-https; provare l'indirizzo di rete prima di darlo
 - [OpenClaw: leggere i log di setup](openclaw-log-setup.md) — stato vero in `Roaming\OpenClawTray\Logs` + porta 18789, non solo il log della tray
