@@ -13,16 +13,16 @@ aspetto del portfolio Otro Rumbo, per chi arriva da Instagram sul telefono.
 Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 
 - En vivo / dónde se ve: aún nada
-- Código: repo privato nuovo (da creare, lo crea Rachele); il portfolio
+- Código: repo privato `rutolorachele-debug/otrorumbo-links`, ramo `main`
+  (HTML e CSS statici, nessuna build); il portfolio
   `rutolorachele-debug/otro-rumbo` si legge e non si modifica
 
 ## Dónde retomar (2026-12-11)
 
-Design approvato da Rachele (versione 7, vedi decisioni). La pagina è in
-locale in `/home/user/pagina-link` (HTML e CSS statici, fuori da questo
-repo; il contenitore della sessione è temporaneo, quindi va caricata nel repo
-nuovo appena esiste). Provata a 390 × 844, 360 × 640 e 1440 × 900.
-Siguiente: Rachele crea il repo privato `otrorumbo-links`.
+Design approvato da Rachele (versione 7, vedi decisioni). La pagina è nel
+repo `otrorumbo-links` su `main` (2026-12-11), riprovata da lì a 390 × 844,
+360 × 640 e 1440 × 900. Siguiente: Rachele collega il repo a Vercel (Lola
+spiega i passi).
 
 ## Decisiones de este frente
 
@@ -90,8 +90,6 @@ Siguiente: Rachele crea il repo privato `otrorumbo-links`.
 
 ## Cola
 
-1. Rachele crea il repo privato su GitHub (Lola spiega i passi)
-2. Lola collega il repo, carica la pagina e la riprova
-3. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
-4. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
-5. Link nella bio di Instagram (Rachele)
+1. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
+2. Copertina nuova (Rachele) e Lola la aggiunge all'anteprima
+3. Link nella bio di Instagram (Rachele)
