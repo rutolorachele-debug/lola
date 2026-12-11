@@ -29,8 +29,8 @@ aquí. Cada `estado.md` tiene su línea aquí, y cada línea apunta a un
   appena aperto; siguiente: Rachele porta il primo esperimento, Lola
   scrive il prompt → [stato](proyectos/art-direction/estado.md)
 - **Pagina link** — pagina di link personale con l'aspetto del portfolio;
-  online su otrorumbo-links.vercel.app; siguiente: Rachele la prova
-  dal telefono e dentro Instagram → [stato](proyectos/pagina-link/estado.md)
+  online su otrorumbo-links.vercel.app; siguiente: copertina nuova
+  per l'anteprima, poi link nella bio → [stato](proyectos/pagina-link/estado.md)
 - **Propuesta de ejemplo** (ejemplo: bórralo cuando tengas el tuyo) — una
   propuesta para un cliente inventado; el resumen del encargo está hecho,
   falta el enfoque; siguiente: el enfoque (agente) →
