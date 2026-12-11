@@ -23,8 +23,8 @@ statici, fuori da questo repo) con le correzioni di Rachele, provata a
 390 × 844, 360 × 640 e 1440 × 900. Email = «Email me» (approvato, tutti
 i bottoni alti 48). CTA «Talk to my portfolio» approvata. Versione 4 in
 prova: grande, due, uno, due (vedi decisioni). Siguiente: Rachele guarda la
-versione 6 e sceglie se provare un vetro più trasparente
-(`--vetro-sidebar`), poi crea il repo privato.
+versione 7 (vetro più trasparente), poi crea il repo
+privato.
 
 ## Decisiones de este frente
 
@@ -68,6 +68,9 @@ versione 6 e sceglie se provare un vetro più trasparente
   uguali tra loro. Tornano uno per riga a larghezza piena con «See more on
   Behance», «Follow me on LinkedIn», «Follow me on Instagram»; calendario
   ed email restano affiancati a 72px.
+- **2026-12-11 · vetro più trasparente (in prova)** — bottoni (non la CTA)
+  con `--vetro-sidebar` del portfolio (bianco 34%) invece di `--vetro-card`
+  (rosato 50%). Da confermare da Rachele.
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -87,7 +90,7 @@ versione 6 e sceglie se provare un vetro più trasparente
 
 ## Cola
 
-1. Rachele guarda la versione 6 e decide se provare il vetro più trasparente
+1. Rachele guarda la versione 7 e decide quale vetro tenere
 2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
 3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
 4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
