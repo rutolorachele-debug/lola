@@ -22,7 +22,7 @@ visiva.
 
 ## Dove riprendere (2026-11-17)
 
-**Mobile: online (Portfolio commit c5d3f80, pubblicato 2026-11-26).**
+**Mobile: online (Portfolio commit d4f372d, 2026-12-11).**
 Fatto: apertura come il desktop (approvata su iPhone); card aperta 570
 su 844, sempre; tag uno per riga, larghi quanto il testo; card chiusa =
 barra e maniglia, che con tocco o trascinamento apre e chiude; barra del
@@ -30,37 +30,20 @@ progetto 8 px sotto l'header, articolo dentro lo schermo; scorrendo, il
 bordo alto sfuma (16 px) e sopra resta il tramonto. Restano com'erano:
 header (logo coi progetti, menu col messaggio 5), sfondo. Schermi bassi
 (~675): «Hola» alla fine sta sopra il bordo, si vede scorrendo (accettato).
+**Movimento della card (punti 8 e 14, approvato su iPhone 2026-12-11):**
+1000 ms, curva del brief (Rachele: vanno bene; 800 non è un token). La
+barra resta sempre ferma: col dito cambia l'altezza della card, non la
+posizione; al rilascio la durata è in proporzione al tragitto restante.
+Chiudendo, messaggi e tag scendono e spariscono sotto il bordo dei tag e
+si nascondono solo a card chiusa (`chatCardShut`). La sfumatura in alto è
+spenta mentre la card si chiude, da chiusa e trascinando. Trascinando col
+mouse il testo non si seleziona.
 Non verificato: tocco su un tag a card aperta, conversazione lunga.
 Aperto e non deciso: il tocco che salta l'apertura.
+Ramo `prova-card-mobile` ancora su GitHub: questa sessione non può
+cancellarlo (403); lo cancella Rachele da GitHub (Branches) o resta.
 
 **Mobile, da fare (Rachele, 2026-11-26), in ordine:**
-8. **Movimento della card (unisce 8 e 14; riscritto da Rachele
-   2026-12-11):** col tocco sulla maniglia (apre e chiude) la barra resta
-   ferma, ok; restano: card molto lenta (1 s, `MOTION.dur.layout`,
-   `power2.inOut`) e, chiudendo, messaggi che spariscono di colpo (il
-   codice li nasconde all'inizio con `data-shut`, la card si chiude vuota).
-   Col trascinamento la barra scende col dito, sparisce e riappare (la
-   card si sposta con `y`, poi torna su accorciandosi): deve restare
-   ferma, i messaggi spariscono dietro di lei come col tocco. Rimbalzo
-   strano all'apertura: col tocco non c'è, probabilmente dal
-   trascinamento (al rilascio riparte con `inOut`). Da verificare.
-   **Durata: resta 1000 ms per ora** (Rachele 2026-12-11; 800 ms non è un
-   token: brief §5 ha 600/1000/3000; si riguarda dopo il resto).
-   **Corretto sul ramo di prova `prova-card-mobile` (Portfolio b526efd,
-   anteprima Vercel, NON online):** messaggi e tag nascosti solo a card
-   arrivata chiusa (stato `chatCardShut`): scendono e spariscono sotto il
-   bordo dei tag; col dito la card cambia altezza invece di spostarsi
-   (barra sempre ferma, misurata a 532 px in tutti i casi); al rilascio la
-   durata è in proporzione al tragitto restante (velocità costante, curva
-   del brief); niente selezione di testo trascinando col mouse (annullava
-   il gesto dopo). Provato da Lola in Chrome a misura iPhone 13. Rachele
-   su iPhone: «problema risolto». Poi trovato: a card chiusa la
-   sfumatura in alto (`.chat-fade`, 80 px) restava accesa e copriva la
-   barra; ora spenta mentre si chiude, da chiusa e trascinando
-   (`data-closing`, `.is-dragging`), commit d4f372d sullo stesso ramo,
-   misurato da Lola. **Approvato da Rachele su iPhone (2026-12-11, «tutto
-   perfetto»):** sfumatura ok, 1000 ms vanno bene, niente rimbalzo
-   segnalato. Da pubblicare (merge su master) con il suo ok.
 9. **Pulsante del prototipo:** in alto a destra nel progetto, non
    flottante come ora.
 10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
@@ -69,7 +52,6 @@ Aperto e non deciso: il tocco che salta l'apertura.
 12. **Logo:** molto piccolo; probabilmente anche su desktop.
 13. **Tag alla riapertura:** aprendo la card con i tag ancora attivi,
     devono comparire insieme ai messaggi, senza rompere il componente.
-14. **Trascinare in giù:** unito all'8 (2026-12-11).
 15. **Apertura, altezza della card:** oggi la card entra più alta dei
     messaggi e lascia uno spazio vuoto sopra; poi, con l'ultimo messaggio
     e i tag, i messaggi scorrono in su e spariscono per far posto a tag e
@@ -78,28 +60,22 @@ Aperto e non deciso: il tocco che salta l'apertura.
     l'ultimo messaggio e i tag la card si alza insieme ai messaggi.
     Nota per quando si fa: oggi la card aperta è 570 su 844, sempre
     (decisione del 2026-11-25); questo punto la cambia durante l'apertura.
-**Siguiente:** Lola e Rachele partono dall'8, uno per volta.
+**Siguiente:** Lola e Rachele partono dal 9, uno per volta.
 
-**Favicon (2026-12-11, Portfolio commit adbb0d3, pubblicato con l'ok di
-Rachele, senza anteprima per sua scelta):** al posto della «N» di Next.js
-(`app/favicon.ico` del modello) e del sole da 2732×2048 / 1,4 MB
-(`public/favicon.png`, tolto) ora il sole di Rachele ritagliato quadrato,
-tratto più spesso, accento #AA316E: `app/favicon.ico` (16+32),
-`app/icon.png` (32), `app/apple-icon.png` (180, su --caldo #FEF8F5, per
-l'iPhone). Next li dichiara da solo: tolto `icons` da `layout.tsx`.
-Verificato in locale (3 icone dichiarate, tutte 200). Originale del sole:
-nella storia di git (prima di adbb0d3) e, secondo il CLAUDE.md del
-Portfolio, in `../Portfolio assets/` sul pc (non controllato). `metadataBase` dice
-`otro-rumbo.vercel.app`: Rachele dice che funzionano entrambi i domini,
+**Favicon (online, Portfolio commit adbb0d3):** il sole di Rachele
+ritagliato quadrato, tratto più spesso, accento #AA316E:
+`app/favicon.ico` (16+32), `app/icon.png` (32), `app/apple-icon.png`
+(180, su --caldo #FEF8F5, per l'iPhone). Next li dichiara da solo (niente
+`icons` in `layout.tsx`). Originale del sole: storia di git e, secondo il
+CLAUDE.md del Portfolio, `../Portfolio assets/` sul pc. `metadataBase`
+dice `otro-rumbo.vercel.app`: funzionano entrambi i domini (Rachele),
 resta così.
 
-**Copertina (2026-12-11, Portfolio commit 6006f64, pubblicata con l'ok di
-Rachele):** `public/copertina.png` (anteprima dei link) ora 1200×630,
-195 KB: fotogramma di `background-blur.mp4` e «otrorumbo» in Redaction 50
-Italic, accento, 72 px, centrato (scelto da Rachele tra 120, 88 e 72;
-Lola consigliava 88). Prima: 5760×3600, 10,9 MB, logo vecchio «Otro
-Rumbo» col sole. Le app tengono in memoria le anteprime vecchie per
-qualche giorno.
+**Copertina (online, Portfolio commit 6006f64):** `public/copertina.png`
+(anteprima dei link), 1200×630, 195 KB: fotogramma di
+`background-blur.mp4` e «otrorumbo» in Redaction 50 Italic, accento,
+72 px, centrato (scelta di Rachele). Le app tengono in memoria le
+anteprime vecchie per qualche giorno.
 
 **Fatto (2026-11-23, sidebar):** ritocchi in commit 1344469 del Portfolio,
 pubblicati (push 9d21e72..1344469, online verificato): "Proyectos" fisso (scorre solo la
