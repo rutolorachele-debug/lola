@@ -29,3 +29,4 @@ Una ficha = un hecho; el diario de un frente, en `historial/`. Este índice se c
 - [Portfolio da iPhone in locale](portfolio-da-iphone-in-locale.md) — allowedDevOrigins + niente API solo-https; provare l'indirizzo di rete prima di darlo
 - [OpenClaw: leggere i log di setup](openclaw-log-setup.md) — stato vero in `Roaming\OpenClawTray\Logs` + porta 18789, non solo il log della tray
 - [Niente "AI" nei testi](niente-ai-nei-testi.md) — il portfolio non si presenta come "AI" nei nomi dei bottoni e nei testi per chi visita
+- [Guardare lo screenshot prima](guardare-screenshot-prima.md) — prima di mandarlo, aprirlo e verificare che mostri la modifica nuova
