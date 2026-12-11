@@ -70,6 +70,14 @@ Portfolio, in `../Portfolio assets/` sul pc (non controllato). `metadataBase` di
 `otro-rumbo.vercel.app`: Rachele dice che funzionano entrambi i domini,
 resta così.
 
+**Copertina (2026-12-11, Portfolio commit 6006f64, pubblicata con l'ok di
+Rachele):** `public/copertina.png` (anteprima dei link) ora 1200×630,
+195 KB: fotogramma di `background-blur.mp4` e «otrorumbo» in Redaction 50
+Italic, accento, 72 px, centrato (scelto da Rachele tra 120, 88 e 72;
+Lola consigliava 88). Prima: 5760×3600, 10,9 MB, logo vecchio «Otro
+Rumbo» col sole. Le app tengono in memoria le anteprime vecchie per
+qualche giorno.
+
 **Fatto (2026-11-23, sidebar):** ritocchi in commit 1344469 del Portfolio,
 pubblicati (push 9d21e72..1344469, online verificato): "Proyectos" fisso (scorre solo la
 lista, `.sidebar-list`), 12 tra le card, chip a 4, card `--vetro-campo`
