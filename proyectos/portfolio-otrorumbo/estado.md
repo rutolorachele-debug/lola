@@ -22,7 +22,7 @@ visiva.
 
 ## Dove riprendere (2026-11-17)
 
-**Mobile: online (Portfolio commit 142be77, 2026-12-11).**
+**Mobile: online (Portfolio commit b4b6ac4, 2026-12-11).**
 Fatto: apertura come il desktop (approvata su iPhone); card aperta 570
 su 844, sempre; tag uno per riga, larghi quanto il testo; card chiusa =
 barra e maniglia, che con tocco o trascinamento apre e chiude; barra del
@@ -43,15 +43,18 @@ mouse il testo non si seleziona.
 etichette se non c'è descrizione), a sinistra, largo quanto il testo, e
 scorre con l'articolo. Niente pulsante flottante. Accanto al titolo no:
 non regge con titoli lunghi (Rachele). Desktop invariato.
+**«Sobre el proyecto» (punto 10, «per adesso va bene»):** una voce per
+paragrafo (Contexto, Equipo, Mentor, Duración, Rol), spazio di 8 px tra
+le voci, niente grassetto (Rachele non lo usa nella pagina). Glovo Duo e
+Pillowtalk, desktop e mobile. Il prompt della chat non è toccato.
 Non verificato: tocco su un tag a card aperta, conversazione lunga.
 Aperto e non deciso: il tocco che salta l'apertura.
-Rami `prova-card-mobile` e `prova-prototipo-mobile` ancora su GitHub:
+Rami `prova-card-mobile`, `prova-prototipo-mobile` e
+`prova-sobre-proyecto` ancora su GitHub:
 questa sessione non può cancellarli (403); li cancella Rachele da GitHub
 (Branches) o restano.
 
 **Mobile, da fare (Rachele, 2026-11-26), in ordine:**
-10. **«Sobre el proyecto»:** la parte finale non ha formattazione. Vedere
-    se succede anche su desktop e correggere anche lì.
 11. **Scrollbar:** toglierla dai progetti su mobile.
 12. **Logo:** molto piccolo; probabilmente anche su desktop.
 13. **Tag alla riapertura:** aprendo la card con i tag ancora attivi,
@@ -64,7 +67,7 @@ questa sessione non può cancellarli (403); li cancella Rachele da GitHub
     l'ultimo messaggio e i tag la card si alza insieme ai messaggi.
     Nota per quando si fa: oggi la card aperta è 570 su 844, sempre
     (decisione del 2026-11-25); questo punto la cambia durante l'apertura.
-**Siguiente:** Lola e Rachele partono dal 10, uno per volta.
+**Siguiente:** Lola e Rachele partono dall'11, uno per volta.
 
 **Favicon (online, Portfolio commit adbb0d3):** il sole di Rachele
 ritagliato quadrato, tratto più spesso, accento #AA316E:
