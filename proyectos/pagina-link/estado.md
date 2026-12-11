@@ -21,9 +21,9 @@ Progetto separato dal portfolio: repo privato suo e indirizzo Vercel suo.
 Versione 2 costruita in locale (`/home/user/pagina-link`, HTML e CSS
 statici, fuori da questo repo) con le correzioni di Rachele, provata a
 390 × 844, 360 × 640 e 1440 × 900. Email = «Email me» (approvato, tutti
-i bottoni alti 48). CTA: sottotitolo approvato, nome provvisorio «Talk to my
-portfolio» da confermare. Siguiente: Rachele conferma il nome, poi crea il
-repo privato.
+i bottoni alti 48). CTA «Talk to my portfolio» approvata. Versione 4 in
+prova: grande, due, uno, due (vedi decisioni). Siguiente: Rachele guarda la
+versione 4, poi crea il repo privato.
 
 ## Decisiones de este frente
 
@@ -55,6 +55,11 @@ repo privato.
   Book a call ed «Email me» affiancati a metà larghezza; poi «See more on
   Behance», «Follow me on LinkedIn», «Follow me on Instagram». Criterio di
   Lola: CTA con raggio 12 (non pillola) per coerenza con la pila.
+- **2026-12-11 · composizione** — CTA «Talk to my portfolio» (genera
+  curiosità, approvata). Sotto: call ed email affiancati, Behance a
+  larghezza piena («See more on Behance», è l'unico link sul lavoro),
+  LinkedIn e Instagram affiancati con il solo nome («Follow me on…» non sta
+  in mezzo bottone). · Intención: ritmo alternato invece di una lista.
 
 ## Fonti trovate nel portfolio (commit c5d3f80)
 
@@ -74,7 +79,7 @@ repo privato.
 
 ## Cola
 
-1. Rachele conferma il nome della CTA (provvisorio «Talk to my portfolio»)
+1. Rachele guarda la versione 4 (composizione grande, due, uno, due)
 2. Rachele crea il repo privato su GitHub (Lola spiega i passi)
 3. Lola costruisce la pagina e la prova a 390 × 844 e su desktop
 4. Rachele collega il repo a Vercel (Lola spiega i passi) e controlla dal telefono
